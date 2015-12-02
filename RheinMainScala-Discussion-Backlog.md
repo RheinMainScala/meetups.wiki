@@ -13,7 +13,7 @@ A3. for-Comprehesions: How exactly does this work?
 
 A4. Mixin and Traits _// we had some basics on traits earlier this year already_
 
-A5. _ : The char formerly known as the underscore // Franck volunteered for this topic
+A5. _ : The char formerly known as the underscore _// Franck volunteered for this topic_
 
 A6. Operator Naming
 
@@ -41,11 +41,11 @@ C2. Spark: Big Data in Scala _// We might have an expert for that topic availabl
 
 C3. ScalaJS _// Franck wanted to look into this_
 
-C4. Play /_/ Martin A. volunteered to introduce the Play Framework to us (Martin L. can help out, but only for the Java-version of the framework - but we have some slides on the architecture and some examples, can be transfered perhaps)_
+C4. Play _// Martin A. volunteered to introduce the Play Framework to us (Martin L. can help out, but only for the Java-version of the framework - but we have some slides on the architecture and some examples, can be transfered perhaps)_
 
 ***
 
 # D) Using Scala in the real world
 D1. Genetic Algorithms _// Martin L. loves GAs and wants to implement something here_
 
-D2. Event Sourcing & CQRS // Markus wants to implement something here
+D2. Event Sourcing & CQRS _// Markus wants to implement something here_
