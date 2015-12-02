@@ -7,7 +7,7 @@ Most of the topics are intentionally kept short (so that the presenter can do so
 # A) Programming
 A1. "Hatefactory": Scala stuff which "supports" unreadable code and might get you a hated person by your colleagues. So what should one avoid?
 
-A2. Patterns: Which design patterns (like the GOF patterns) should (not) be used in Scala? 
+A2. Patterns: Which design patterns (like the GOF patterns) should still/not be used in Scala? 
 
 A3. for-Comprehesions: How exactly does this work?
 
