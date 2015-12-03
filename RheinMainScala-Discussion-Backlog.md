@@ -17,7 +17,7 @@ A5. _ : The char formerly known as the underscore _// Franck volunteered for thi
 
 A6. Operator Naming
 
-A7. Type Programming _// does this address [this topic](https://stackoverflow.com/questions/4415511/scala-type-programming-resources)?_
+A7. Type Level Programming _// addresses [this topic](https://stackoverflow.com/questions/4415511/scala-type-programming-resources)_
 
 ***
 
