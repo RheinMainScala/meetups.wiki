@@ -9,11 +9,11 @@ A1. "Hatefactory": Scala stuff which "supports" unreadable code and might get yo
 
 A2. Patterns: Which design patterns (like the GOF patterns) should still/not be used in Scala? 
 
-A3. for-Comprehesions: How exactly does this work?
+A3. for-Comprehesions: How exactly does this work? [DONE by Markus in February]
 
 A4. Mixin and Traits _// we had some basics on traits earlier this year already_
 
-A5. _ : The char formerly known as the underscore _// Franck volunteered for this topic_
+A5. _ : The char formerly known as the underscore _// Franck volunteered for this topic_ [DONE by Franck in January]
 
 A6. Operator Naming
 
@@ -30,12 +30,12 @@ B3. Usage of Scala Tests and Specs (for example to test some Java code, so that 
 
 B4. Scala <-interaction-> Java: Do's and Don'ts _// Markus G. can do a rant herefore_
 
-B5. Gatling _// Kristine wanted to show us how to use Gatling and its Scala DSL (and hence how to get rid of this stupid  JMeter-XML stuff for load testing)_
+B5. Gatling _// Kristine wanted to show us how to use Gatling and its Scala DSL (and hence how to get rid of this stupid  JMeter-XML stuff for load testing)_ [DONE by Kristine in March]
 
 ***
 
 # C) Frameworks and Architecture
-C1. Akka: How do Actors work? (Meanwhile we should know as this stuff is from 1973 ;-)
+C1. Akka: How do Actors work? (Meanwhile we should know as this stuff is from 1973 ;-) [DONE by Martin K. in March]
 
 C2. Spark: Big Data in Scala _// We might have an expert for that topic available soon, details to follow_
 
