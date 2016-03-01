@@ -9,7 +9,7 @@ A1. "Hatefactory": Scala stuff which "supports" unreadable code and might get yo
 
 A2. Patterns: Which design patterns (like the GOF patterns) should still/not be used in Scala? 
 
-A3. for-Comprehesions: How exactly does this work? [DONE by Markus in February]
+A3. for-Comprehensions: How exactly does this work? [DONE by Markus in February]
 
 A4. Mixin and Traits _// we had some basics on traits earlier this year already_
 
