@@ -1,6 +1,8 @@
 In the meetup on Dec 1st, 2015 we discussed some topics which we might want to present to our group sooner or later.
 Most of the topics are intentionally kept short (so that the presenter can do something in some reasonable preparation time). 
 
+Update on March 1st, 2016: Marked presented topics by _DONE_
+
 
 ***
 
